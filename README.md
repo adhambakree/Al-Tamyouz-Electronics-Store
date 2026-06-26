@@ -6,9 +6,10 @@ Electronics Retail Sales Dashboard (Power BI)
 An interactive and dynamic Power BI dashboard designed to analyze and monitor retail sales performance for an electronics store. This project focuses on evaluating customer purchasing behavior, identifying top-performing electronic products, and tracking key revenue metrics to support data-driven decision-making.
 
 ## 🛠️ Tools & Technologies Used
-* **Data Visualization & Analytics:** Microsoft Power BI
-* **Data Management:** Microsoft Excel (Transactional Datasets)
-* **Core Analytics Concepts:** Data Modeling, Dashboard Design, Interactive Filtering (DAX)
+* **Database & Querying:** SQL Server (Data extraction & analysis queries)
+* **Data Visualization:** Microsoft Power BI (Dashboard design & DAX interactive filtering)
+* **Data Management:** Microsoft Excel (Transactional datasets)
+* **Presentation:** Microsoft PowerPoint (Business insights presentation)
 
 ## 📊 Key Features & Insights Developed
 * **Sales Performance Tracking:** Real-time visibility into overall revenue, quantity sold, and profit margins.
